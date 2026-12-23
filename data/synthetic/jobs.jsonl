@@ -1,0 +1,60 @@
+{"job_id": "JOB-0001", "title": "AI Engineer", "required_skills": ["FastAPI", "Sql", "GIT", "Communication"], "preferred_skills": ["Data Analysis"], "created_at": "2026-07-26T12:46:00"}
+{"job_id": "JOB-0002", "title": "Junior Python Developer", "required_skills": ["pandas", "FastAPI", "Deep Learning"], "preferred_skills": ["sql", "Excel"], "created_at": "2026-11-20T12:29:00"}
+{"job_id": "JOB-0003", "title": "Backend Developer", "required_skills": ["ML", "deep learning", "FastAPI", "pandas"], "preferred_skills": ["Sql"], "created_at": "2026-07-29T11:21:00"}
+{"job_id": "JOB-0004", "title": "Backend Developer", "required_skills": ["machine learning", "Communication"], "preferred_skills": ["Pandas", "MS Excel"], "created_at": "2026-12-03T08:00:00"}
+{"job_id": "JOB-0005", "title": "Backend Developer", "required_skills": ["communication", "machine learning"], "preferred_skills": ["Git"], "created_at": "2026-12-03T14:25:00"}
+{"job_id": "JOB-0006", "title": "Software Engineer", "required_skills": ["Git", "Pandas"], "preferred_skills": ["Deep Learning", "PYTHON", "sql"], "created_at": "2026-11-06T11:01:00"}
+{"job_id": "JOB-0007", "title": "Backend Developer", "required_skills": ["ML", "deep learning"], "preferred_skills": ["data analysis", "Sql", "python"], "created_at": "2026-07-05T12:18:00"}
+{"job_id": "JOB-0008", "title": "Data Analyst", "required_skills": ["Communication", "Data Analysis", "Pandas"], "preferred_skills": ["MS Excel"], "created_at": "2026-10-05T08:14:00"}
+{"job_id": "JOB-0009", "title": "AI Engineer", "required_skills": ["SQL", "ML", "Data Analysis", "Communication"], "preferred_skills": ["Python", "Deep Learning", "fastapi"], "created_at": "2026-11-07T17:03:00"}
+{"job_id": "JOB-0010", "title": "Junior Python Developer", "required_skills": ["deep learning", "machine learning", "Fast API"], "preferred_skills": ["Git", "Sql"], "created_at": "2026-08-15T18:40:00"}
+{"job_id": "JOB-0011", "title": "Junior Python Developer", "required_skills": ["FastAPI", "sql", "Deep Learning", "Communication"], "preferred_skills": ["GIT"], "created_at": "2026-11-29T09:18:00"}
+{"job_id": "JOB-0012", "title": "Data Analyst", "required_skills": ["pandas", "data analysis", "Deep Learning", "SQL"], "preferred_skills": ["Python"], "created_at": "2026-11-11T15:58:00"}
+{"job_id": "JOB-0013", "title": "Machine Learning Engineer", "required_skills": ["ML", "Excel", "communication", "GIT"], "preferred_skills": ["data analysis"], "created_at": "2026-07-13T09:57:00"}
+{"job_id": "JOB-0014", "title": "Software Engineer", "required_skills": ["PYTHON", "machine learning", "Sql"], "preferred_skills": ["Excel"], "created_at": "2026-09-06T13:51:00"}
+{"job_id": "JOB-0015", "title": "Backend Developer", "required_skills": ["PYTHON", "MS Excel"], "preferred_skills": ["Pandas"], "created_at": "2026-09-16T13:57:00"}
+{"job_id": "JOB-0016", "title": "Backend Developer", "required_skills": ["data analysis", "Sql", "Machine Learning"], "preferred_skills": ["Deep Learning", "Excel"], "created_at": "2026-09-01T14:44:00"}
+{"job_id": "JOB-0017", "title": "Machine Learning Engineer", "required_skills": ["Python", "Sql", "ML", "Pandas"], "preferred_skills": ["communication", "GIT", "Excel"], "created_at": "2026-08-09T17:24:00"}
+{"job_id": "JOB-0018", "title": "Software Engineer", "required_skills": ["Communication", "PYTHON", "ML"], "preferred_skills": ["git", "Fast API"], "created_at": "2026-06-27T18:33:00"}
+{"job_id": "JOB-0019", "title": "Backend Developer", "required_skills": ["Excel", "ML", "Deep Learning", "Data Analysis"], "preferred_skills": ["Sql", "FastAPI", "pandas"], "created_at": "2026-12-10T18:41:00"}
+{"job_id": "JOB-0020", "title": "Data Analyst", "required_skills": ["Sql", "ML", "communication"], "preferred_skills": ["pandas", "FastAPI"], "created_at": "2026-09-03T08:32:00"}
+{"job_id": "JOB-0021", "title": "Backend Developer", "required_skills": ["Communication", "Excel"], "preferred_skills": ["GIT", "pyhton", "Pandas"], "created_at": "2026-10-16T13:07:00"}
+{"job_id": "JOB-0022", "title": "Machine Learning Engineer", "required_skills": ["GIT", "Python", "Machine Learning", "deep learning"], "preferred_skills": ["communication", "Fast API", "pandas"], "created_at": "2026-12-08T18:29:00"}
+{"job_id": "JOB-0023", "title": "Machine Learning Engineer", "required_skills": ["data analysis", "Communication", "Machine Learning", "python"], "preferred_skills": ["pandas", "SQL", "Fast API"], "created_at": "2026-09-22T18:51:00"}
+{"job_id": "JOB-0024", "title": "Backend Developer", "required_skills": ["Deep Learning", "ML", "fastapi", "Communication"], "preferred_skills": ["sql"], "created_at": "2026-07-24T14:13:00"}
+{"job_id": "JOB-0025", "title": "Backend Developer", "required_skills": ["Excel", "ML"], "preferred_skills": ["git", "Deep Learning"], "created_at": "2026-11-21T16:08:00"}
+{"job_id": "JOB-0026", "title": "AI Engineer", "required_skills": ["deep learning", "communication", "sql", "Data Analysis"], "preferred_skills": ["machine learning", "excel", "PYTHON"], "created_at": "2026-10-01T18:38:00"}
+{"job_id": "JOB-0027", "title": "Software Engineer", "required_skills": ["communication", "Sql", "git"], "preferred_skills": ["Data Analysis", "Deep Learning"], "created_at": "2026-11-02T12:53:00"}
+{"job_id": "JOB-0028", "title": "AI Engineer", "required_skills": ["MS Excel", "Fast API"], "preferred_skills": ["deep learning", "git", "Machine Learning"], "created_at": "2026-12-22T18:11:00"}
+{"job_id": "JOB-0029", "title": "Junior Python Developer", "required_skills": ["Git", "communication", "Deep Learning"], "preferred_skills": ["Data Analysis", "Fast API", "SQL"], "created_at": "2026-10-10T08:33:00"}
+{"job_id": "JOB-0030", "title": "AI Engineer", "required_skills": ["FastAPI", "sql"], "preferred_skills": ["deep learning", "Machine Learning"], "created_at": "2026-07-09T12:13:00"}
+{"job_id": "JOB-0031", "title": "Software Engineer", "required_skills": ["GIT", "Pandas", "Deep Learning", "ML"], "preferred_skills": ["excel", "FastAPI", "pyhton"], "created_at": "2026-09-29T14:26:00"}
+{"job_id": "JOB-0032", "title": "Data Analyst", "required_skills": ["Data Analysis", "Git"], "preferred_skills": ["Pandas", "Communication", "deep learning"], "created_at": "2026-08-12T12:28:00"}
+{"job_id": "JOB-0033", "title": "Machine Learning Engineer", "required_skills": ["deep learning", "Fast API"], "preferred_skills": ["Data Analysis", "Machine Learning", "Git"], "created_at": "2026-11-20T12:00:00"}
+{"job_id": "JOB-0034", "title": "Software Engineer", "required_skills": ["excel", "python", "FastAPI"], "preferred_skills": ["git", "Deep Learning"], "created_at": "2026-11-11T13:04:00"}
+{"job_id": "JOB-0035", "title": "Machine Learning Engineer", "required_skills": ["sql", "Deep Learning", "git", "pyhton"], "preferred_skills": ["Pandas", "Excel"], "created_at": "2026-12-10T13:21:00"}
+{"job_id": "JOB-0036", "title": "Junior Python Developer", "required_skills": ["data analysis", "communication", "pandas", "Excel"], "preferred_skills": ["deep learning", "ML", "pyhton"], "created_at": "2026-12-15T13:24:00"}
+{"job_id": "JOB-0037", "title": "AI Engineer", "required_skills": ["Python", "Fast API", "Pandas"], "preferred_skills": ["Communication", "ML"], "created_at": "2026-07-18T10:49:00"}
+{"job_id": "JOB-0038", "title": "Backend Developer", "required_skills": ["pandas", "Deep Learning", "Machine Learning", "Communication"], "preferred_skills": ["Excel", "Data Analysis", "PYTHON"], "created_at": "2026-12-16T10:01:00"}
+{"job_id": "JOB-0039", "title": "Backend Developer", "required_skills": ["ML", "Pandas", "Fast API", "Git"], "preferred_skills": ["Deep Learning", "MS Excel"], "created_at": "2026-10-12T13:01:00"}
+{"job_id": "JOB-0040", "title": "Junior Python Developer", "required_skills": ["PYTHON", "machine learning", "data analysis", "fastapi"], "preferred_skills": ["Deep Learning"], "created_at": "2026-12-16T12:38:00"}
+{"job_id": "JOB-0041", "title": "Software Engineer", "required_skills": ["SQL", "GIT", "pandas"], "preferred_skills": ["Communication"], "created_at": "2026-10-02T16:18:00"}
+{"job_id": "JOB-0042", "title": "AI Engineer", "required_skills": ["Git", "sql", "Machine Learning", "PYTHON"], "preferred_skills": ["Communication"], "created_at": "2026-11-23T14:34:00"}
+{"job_id": "JOB-0043", "title": "Junior Python Developer", "required_skills": ["Git", "Sql", "MS Excel"], "preferred_skills": ["Machine Learning"], "created_at": "2026-11-28T12:12:00"}
+{"job_id": "JOB-0044", "title": "Machine Learning Engineer", "required_skills": ["communication", "Git", "ML", "Sql"], "preferred_skills": ["python", "FastAPI", "excel"], "created_at": "2026-08-13T17:31:00"}
+{"job_id": "JOB-0045", "title": "AI Engineer", "required_skills": ["Machine Learning", "pandas", "data analysis", "GIT"], "preferred_skills": ["FastAPI", "Communication"], "created_at": "2026-12-09T12:44:00"}
+{"job_id": "JOB-0046", "title": "Machine Learning Engineer", "required_skills": ["pandas", "excel", "deep learning"], "preferred_skills": ["GIT", "sql"], "created_at": "2026-07-28T18:46:00"}
+{"job_id": "JOB-0047", "title": "Machine Learning Engineer", "required_skills": ["git", "ML", "SQL"], "preferred_skills": ["Deep Learning", "Python", "Fast API"], "created_at": "2026-07-29T16:12:00"}
+{"job_id": "JOB-0048", "title": "Backend Developer", "required_skills": ["python", "deep learning", "Pandas", "excel"], "preferred_skills": ["Fast API", "Communication", "data analysis"], "created_at": "2026-12-08T10:23:00"}
+{"job_id": "JOB-0049", "title": "Data Analyst", "required_skills": ["git", "python", "pandas"], "preferred_skills": ["communication", "SQL", "Deep Learning"], "created_at": "2026-07-29T15:10:00"}
+{"job_id": "JOB-0050", "title": "Machine Learning Engineer", "required_skills": ["pandas", "machine learning", "fastapi"], "preferred_skills": ["SQL", "Python"], "created_at": "2026-12-12T11:33:00"}
+{"job_id": "JOB-0051", "title": "Machine Learning Engineer", "required_skills": ["Data Analysis", "ML", "fastapi", "deep learning"], "preferred_skills": ["Pandas", "git", "sql"], "created_at": "2026-09-28T18:24:00"}
+{"job_id": "JOB-0052", "title": "Junior Python Developer", "required_skills": ["data analysis", "Communication", "Git"], "preferred_skills": ["python", "FastAPI", "machine learning"], "created_at": "2026-10-14T10:14:00"}
+{"job_id": "JOB-0053", "title": "Backend Developer", "required_skills": ["Machine Learning", "Pandas", "deep learning", "Communication"], "preferred_skills": ["Excel", "Python"], "created_at": "2026-10-25T18:30:00"}
+{"job_id": "JOB-0054", "title": "Data Analyst", "required_skills": ["excel", "SQL"], "preferred_skills": ["pyhton"], "created_at": "2026-11-17T10:03:00"}
+{"job_id": "JOB-0055", "title": "Backend Developer", "required_skills": ["Excel", "python", "fastapi", "git"], "preferred_skills": ["Data Analysis"], "created_at": "2026-11-26T15:55:00"}
+{"job_id": "JOB-0056", "title": "Data Analyst", "required_skills": ["sql", "GIT", "FastAPI", "Machine Learning"], "preferred_skills": ["Excel", "Data Analysis", "deep learning"], "created_at": "2026-11-23T17:04:00"}
+{"job_id": "JOB-0057", "title": "AI Engineer", "required_skills": ["MS Excel", "Machine Learning"], "preferred_skills": ["Git"], "created_at": "2026-11-28T17:02:00"}
+{"job_id": "JOB-0058", "title": "Junior Python Developer", "required_skills": ["Sql", "git", "pyhton"], "preferred_skills": ["Communication", "data analysis", "deep learning"], "created_at": "2026-10-09T13:55:00"}
+{"job_id": "JOB-0059", "title": "Junior Python Developer", "required_skills": ["excel", "ML", "deep learning"], "preferred_skills": ["pandas"], "created_at": "2026-10-24T11:58:00"}
+{"job_id": "JOB-0060", "title": "Software Engineer", "required_skills": ["PYTHON", "excel"], "preferred_skills": ["sql", "Data Analysis", "Machine Learning"], "created_at": "2026-09-28T18:13:00"}
